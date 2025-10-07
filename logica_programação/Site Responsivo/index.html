@@ -1,0 +1,106 @@
+<!-- Desenvolvido por Allison Ruan de Macedo
+ RGM: 11251102325 -->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/receitas.css">
+    <link rel="stylesheet" href="css/home-style.css">
+    <link rel="shortcut icon" href="imagens/livro-de-receitas.png" type="image/x-icon">
+    <title>Site de Receitas</title>
+</head>
+<body>
+    <header>
+        <h1>Site de Receitas</h1>
+        <p>Bem vindo ao nosso site de receitas</p>
+        <p>Descubra receitas simples</p>
+ 
+        <nav>
+            <a href="#Home">Conheça as receitas</a>
+        </nav>
+    </header>
+    <section class="banner">
+        <img id="slide" src="imagens/bolocenoura.jpeg" alt="Banner receitas">
+    </section>
+
+<script>
+
+        let imagens = [
+            "Imagens/bolocenoura.jpeg",
+            "Imagens/bolochocolate.png",
+            "Imagens/strongonoff.png",
+            "Imagens/tortaDeFrango.jpg",
+            "imagens/coxinha.jpg",
+            "imagens/bollinha-de-queijo.jpg"
+        ];
+    
+        let index = 0;
+        let slide = document.getElementById("slide");
+        
+        function trocarImagem() {
+        index++;
+        if(index >= imagens.length) {
+            index = 0;
+        }
+        slide.style.opacity - 0; //fade out
+        setTimeout(()=> {
+            slide.src = imagens[index];
+            slide.style.opacity = 1; //fade in      
+        }, 500);
+        }
+    
+        setInterval(trocarImagem, 3000); //troca a imagem a cada 3s
+</script>
+
+<main class="rceita-container">
+    <div class="grid">
+        <a href="#" id="Home"></a>
+        <h2>Escola uma receita</h2>
+ 
+        <div class="card-receita">
+            <img  src="imagens/bolocenoura.jpeg" alt="Imagem receita">
+            <h3>Bolo Cenoura</h3>
+            <a href="bolo-cenoura.html" class="btn-receita">Ver Receita</a>
+         </div>
+ 
+        <div class="card-receita">
+           <img src="imagens/bolochocolate.png" alt="Imagem receita">
+           <h3>Bolo Chocolate</h3>
+           <a href="chocolate.html" class="btn-receita">Ver Receita</a>
+        </div>
+ 
+        <div class="card-receita">
+            <img src="imagens/strongonoff.png" alt="Imagem receita">
+            <h3>Strogonoff</h3>
+            <a href="strogonoff.html" class="btn-receita">Ver Receita</a>
+         </div> <br><br>
+
+        <div class="card-receita">
+            <img src="imagens/tortaDeFrango.jpg" alt="Imagem receita">
+            <h3>Torta de Frango</h3>
+            <a href="torta-de-frango.html" class="btn-receita">Ver Receita</a>
+         </div>
+
+        <div class="card-receita">
+            <img src="imagens/coxinha.jpg" alt="Imagem receita">
+            <h3>Coxinha</h3>
+            <a href="coxinha.html" class="btn-receita">Ver Receita</a>
+         </div>
+
+        <div class="card-receita">
+            <img src="imagens/bollinha-de-queijo.jpg" alt="Imagem receita">
+            <h3>Bolinha de Queijo</h3>
+            <a href="bolinha-de-queijo.html" class="btn-receita">Ver Receita</a>
+         </div>
+
+    </div>     
+</main>
+ 
+    <footer>
+        <p>&copy; 2025 Site de receitas</p>
+        <a href="desenvolvedor.html">Desenvolvedor</a>
+    </footer>
+</body>
+</html>
